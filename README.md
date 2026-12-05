@@ -1,96 +1,47 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:ff7a2f,100:0d1117&height=240&section=header&text=Ramdhani%20Hadi%20Winarno&fontSize=44&fontColor=f5f1ea&fontAlignY=40&desc=aka%20DhanzzZ&descSize=18&descAlignY=60&descColor=ffb27a&animation=fadeIn" alt="Ramdhani Hadi Winarno" width="100%">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF8A45&center=true&vCenter=true&width=620&height=44&lines=Founder+of+Nexty+Labs;Fullstack+Developer;Bug+Hunter;Cyber+Security+Enthusiast;Building+things+that+ship" alt="Typing intro">
-
-<br>
-
-<p>
-  <img src="https://img.shields.io/badge/Based%20in-Indonesia-0d1117?style=flat-square&labelColor=ff7a2f" alt="Indonesia">
-  <img src="https://img.shields.io/badge/Open%20for-Collaboration-0d1117?style=flat-square&labelColor=ff7a2f" alt="Open for collaboration">
-  <img src="https://img.shields.io/github/followers/RamdhaniHW420?style=flat-square&label=followers&labelColor=ff7a2f&color=0d1117" alt="Followers">
-  <img src="https://komarev.com/ghpvc/?username=RamdhaniHW420&label=views&color=ff7a2f&style=flat-square&labelColor=0d1117" alt="Profile views">
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/ramdhani-hadi-winarno/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=ff7a2f" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/ramdhanihw.xyz"><img src="https://img.shields.io/badge/Instagram-%40ramdhanihw.xyz-0d1117?style=for-the-badge&logo=instagram&logoColor=white&labelColor=ff7a2f" alt="Instagram"></a>
-</p>
-
-</div>
-
-<br>
-
-```console
-$ whoami
-ramdhani hadi winarno  /  fullstack developer  /  bug hunter
-
-$ cat stack.txt
-typescript / javascript / python / c++ / go / react / next.js / express / laravel
-
-$ ./now.sh
-founder   ->  Nexty Labs
-building  ->  web, mobile & IoT products
-hunting   ->  web & API vulnerabilities
-```
-
-<br>
-
-<div align="center">
-
-## ⚡ Coding Time
-
-<sub>01 Mar 2022 - 05 Dec 2026 &nbsp;•&nbsp; <b>5082 hrs 11 mins</b> total</sub>
-
-</div>
-
-```console
-💻 Languages
-TypeScript   1965h 57m  ████████████████████████  165.07 %
-JavaScript   1009h  7m  ████████████░░░░░░░░░░░░   84.73 %
-Python        725h 34m  █████████░░░░░░░░░░░░░░░   60.92 %
-C++           718h 27m  █████████░░░░░░░░░░░░░░░   60.33 %
-HTML          241h 21m  ███░░░░░░░░░░░░░░░░░░░░░   20.27 %
-Vue           108h 24m  █░░░░░░░░░░░░░░░░░░░░░░░    9.10 %
-CSS           104h 20m  █░░░░░░░░░░░░░░░░░░░░░░░    8.76 %
-Go             83h 20m  █░░░░░░░░░░░░░░░░░░░░░░░    7.00 %
-
-⚡ Frameworks
-React         1359h  1m  █████████████████░░░░░░░  114.11 %
-Tailwind CSS  1190h 39m  ███████████████░░░░░░░░░   99.97 %
-Express.js    1045h 33m  █████████████░░░░░░░░░░░   87.79 %
-Next.js        549h 15m  ███████░░░░░░░░░░░░░░░░░   46.12 %
-Vite           470h  8m  ██████░░░░░░░░░░░░░░░░░░   39.48 %
-React Native   339h 36m  ████░░░░░░░░░░░░░░░░░░░░   28.52 %
-```
-
-<details>
-<summary><b>📊 Show full breakdown</b></summary>
-
-<br>
-
-```console
-Java 59h 50m (5.02%) · Rust 29h (2.44%) · Shell 15h 6m (1.27%) · PHP 12h 17m (1.03%)
-Dockerfile 7h 47m (0.65%) · Kotlin 1h 35m (0.13%)
-
-Mongoose 328h · Flask 275h · SQLAlchemy 275h · Supabase 211h · Vue.js 198h
-Jest 88h · FastAPI 66h · Axum 48h · Serde 48h · Tokio 48h · Firebase 36h
-```
-
-</details>
-
-<br>
-
-<div align="center">
-
-## 💻 Languages on GitHub
-
-<img src="./github-metrics.svg" alt="GitHub languages" width="70%">
+<img src="./japan/hero.svg" alt="Ramdhani Hadi Winarno - Founder of Nexty Labs, Fullstack Developer, Bug Hunter" width="100%">
 
 <br><br>
 
-## 🛠️ Tech Stack
+<p>
+  <img src="https://img.shields.io/badge/Based%20in-Indonesia-0b0a0f?style=flat-square&labelColor=ff6a1f" alt="Indonesia">
+  <img src="https://img.shields.io/badge/Open%20for-Collaboration-0b0a0f?style=flat-square&labelColor=ff6a1f" alt="Open for collaboration">
+  <img src="https://img.shields.io/github/followers/RamdhaniHW420?style=flat-square&label=followers&labelColor=ff6a1f&color=0b0a0f" alt="Followers">
+  <img src="https://komarev.com/ghpvc/?username=RamdhaniHW420&label=views&color=ff6a1f&style=flat-square&labelColor=0b0a0f" alt="Profile views">
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/ramdhani-hadi-winarno/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b0a0f?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=ff6a1f" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/ramdhanihw.xyz"><img src="https://img.shields.io/badge/Instagram-%40ramdhanihw.xyz-0b0a0f?style=for-the-badge&logo=instagram&logoColor=white&labelColor=ff6a1f" alt="Instagram"></a>
+</p>
+
+<br>
+
+<img src="./japan/sec-about.svg" alt="About Me" width="100%">
+
+<img src="./japan/about.svg" alt="whoami: fullstack developer, bug hunter, founder of Nexty Labs" width="100%">
+
+<br><br>
+
+<img src="./japan/sec-projects.svg" alt="Selected Works" width="100%">
+
+<br>
+
+<img src="./japan/card-nexty.svg" alt="Nexty Labs - Agensi digital yang saya dirikan." width="410">
+<img src="./japan/card-aedora.svg" alt="AEDORA - Game pixel-art edukasi DBD untuk siswa SMP." width="410">
+<img src="./japan/card-finesa.svg" alt="FINESA - Aplikasi edukasi finansial bergamifikasi." width="410">
+<img src="./japan/card-soloverse.svg" alt="SoloVerse - Game bertema budaya Solo." width="410">
+<img src="./japan/card-pyra.svg" alt="PYRA Rover - Rover deteksi kebakaran dengan web monitoring." width="410">
+<img src="./japan/card-uria.svg" alt="URIA - Web monitoring biofeedback dengan sensor EMG." width="410">
+<img src="./japan/card-jernih.svg" alt="Jernih - Monitoring alat filtrasi air berbasis sensor." width="410">
+<img src="./japan/card-ceklabel.svg" alt="Cek Label - Analisis komposisi kemasan makanan dengan AI." width="410">
+
+<br><br>
+
+<img src="./japan/sec-stack.svg" alt="Tech Stack" width="100%">
+
+<br><br>
 
 <sub>LANGUAGES</sub><br>
 <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,go,php,rust,java&theme=dark" alt="Languages"><br><br>
@@ -105,35 +56,24 @@ Jest 88h · FastAPI 66h · Axum 48h · Serde 48h · Tokio 48h · Firebase 36h
 
 <br><br>
 
-## 🚀 Focus Areas
+<img src="./japan/sec-time.svg" alt="Coding Time" width="100%">
+
+<img src="./japan/coding-time.svg" alt="5,082 hours of coding. TypeScript 38.7%, JavaScript 19.9%, Python 14.3%, C++ 14.1%" width="100%">
 
 </div>
 
-<details open>
-<summary><b>🌐 Web &amp; Mobile</b></summary>
-
-React, Next.js, Node, Express, Laravel, and React Native.
-
-</details>
-
 <details>
-<summary><b>🛡️ Security Research</b></summary>
+<summary><b>📊 Show full breakdown</b></summary>
 
-Bug hunting on web apps and APIs.
+<br>
 
-</details>
+```text
+Java 59h 50m (1.18%) · Rust 29h (0.57%) · Shell 15h 6m (0.30%) · PHP 12h 17m (0.24%)
+Dockerfile 7h 47m (0.15%) · Kotlin 1h 35m (0.03%)
 
-<details>
-<summary><b>🔌 IoT Prototypes</b></summary>
-
-Hardware tinkering with Arduino.
-
-</details>
-
-<details>
-<summary><b>📦 Products</b></summary>
-
-Building and shipping software at Nexty Labs.
+Mongoose 328h · Flask 275h · SQLAlchemy 275h · Supabase 211h · Vue.js 198h
+Jest 88h · FastAPI 66h · Axum 48h · Serde 48h · Tokio 48h · Firebase 36h
+```
 
 </details>
 
@@ -141,18 +81,22 @@ Building and shipping software at Nexty Labs.
 
 <div align="center">
 
-## 📈 Activity
+<img src="./japan/sec-activity.svg" alt="Activity" width="100%">
 
-<img src="https://streak-stats.demolab.com?user=RamdhaniHW420&hide_border=true&background=0d1117&ring=ff8a45&fire=ff8a45&currStreakLabel=ff8a45&sideLabels=c9d1d9&currStreakNum=f5f1ea&sideNums=f5f1ea&dates=6b7480&stroke=30363d" alt="GitHub streak">
+<br><br>
 
-<br>
+<img src="https://streak-stats.demolab.com?user=RamdhaniHW420&hide_border=true&background=0b0a0f&ring=ff6a1f&fire=ff6a1f&currStreakLabel=ff6a1f&sideLabels=c9d1d9&currStreakNum=f5f1ea&sideNums=f5f1ea&dates=6b7480&stroke=30363d" alt="GitHub streak">
+
+<br><br>
+
+<img src="./github-metrics.svg" alt="GitHub languages" width="70%">
+
+<br><br>
 
 <img src="./github-overview.svg" alt="Contribution calendar" width="80%">
 
 <br><br>
 
-<sub>Open for collaboration. Say hi 👋</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7a2f,100:0d1117&height=120&section=footer" alt="" width="100%">
+<img src="./japan/footer.svg" alt="またね - Open for collaboration" width="100%">
 
 </div>
