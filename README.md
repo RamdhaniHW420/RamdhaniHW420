@@ -1,24 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:ff7a2f,100:0d1117&height=260&section=header&text=Ramdhani%20Hadi%20Winarno&fontSize=44&fontColor=f5f1ea&fontAlignY=38&desc=aka%20DhanzzZ&descSize=18&descAlignY=58&descColor=ffb27a&animation=twinkling" alt="Ramdhani Hadi Winarno" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:ff7a2f,100:0d1117&height=240&section=header&text=Ramdhani%20Hadi%20Winarno&fontSize=44&fontColor=f5f1ea&fontAlignY=40&desc=aka%20DhanzzZ&descSize=18&descAlignY=60&descColor=ffb27a&animation=fadeIn" alt="Ramdhani Hadi Winarno" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF8A45&center=true&vCenter=true&width=620&height=44&lines=Founder+of+Nexty+Labs;Fullstack+Developer;Bug+Hunter;Cyber+Security+Enthusiast;Building+things+that+ship" alt="Typing intro">
 
 <br>
 
-<img src="https://img.shields.io/badge/Based%20in-Indonesia-0d1117?style=for-the-badge&labelColor=ff7a2f" alt="Indonesia">
-<img src="https://img.shields.io/badge/Open%20for-Collaboration-0d1117?style=for-the-badge&labelColor=ff7a2f" alt="Open for collaboration">
+<p>
+  <img src="https://img.shields.io/badge/Based%20in-Indonesia-0d1117?style=flat-square&labelColor=ff7a2f" alt="Indonesia">
+  <img src="https://img.shields.io/badge/Open%20for-Collaboration-0d1117?style=flat-square&labelColor=ff7a2f" alt="Open for collaboration">
+  <img src="https://img.shields.io/github/followers/RamdhaniHW420?style=flat-square&label=followers&labelColor=ff7a2f&color=0d1117" alt="Followers">
+  <img src="https://komarev.com/ghpvc/?username=RamdhaniHW420&label=views&color=ff7a2f&style=flat-square&labelColor=0d1117" alt="Profile views">
+</p>
 
 <p>
   <a href="https://www.linkedin.com/in/ramdhani-hadi-winarno/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=ff7a2f" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/ramdhanihw.xyz"><img src="https://img.shields.io/badge/Instagram-%40ramdhanihw.xyz-0d1117?style=for-the-badge&logo=instagram&logoColor=white&labelColor=ff7a2f" alt="Instagram"></a>
-  <img src="https://img.shields.io/github/followers/RamdhaniHW420?style=for-the-badge&label=followers&labelColor=ff7a2f&color=0d1117" alt="Followers">
-  <img src="https://komarev.com/ghpvc/?username=RamdhaniHW420&label=views&color=ff7a2f&style=for-the-badge&labelColor=0d1117" alt="Profile views">
 </p>
 
 </div>
 
----
+<br>
 
 ```console
 $ whoami
@@ -33,16 +35,17 @@ building  ->  web, mobile & IoT products
 hunting   ->  web & API vulnerabilities
 ```
 
+<br>
+
 <div align="center">
 
-## ⚡ Coding Time Tracker
+## ⚡ Coding Time
+
+<sub>01 Mar 2022 - 05 Dec 2026 &nbsp;•&nbsp; <b>5082 hrs 11 mins</b> total</sub>
 
 </div>
 
 ```console
-Period     : 01 Mar 2022 - 05 Dec 2026
-Total Time : 5082 hrs 11 mins
-
 💻 Languages
 TypeScript   1965h 57m  ████████████████████████  165.07 %
 JavaScript   1009h  7m  ████████████░░░░░░░░░░░░   84.73 %
@@ -63,7 +66,7 @@ React Native   339h 36m  ████░░░░░░░░░░░░░░�
 ```
 
 <details>
-<summary><b>📊 Show full breakdown (more languages &amp; frameworks)</b></summary>
+<summary><b>📊 Show full breakdown</b></summary>
 
 <br>
 
@@ -77,17 +80,15 @@ Jest 88h · FastAPI 66h · Axum 48h · Serde 48h · Tokio 48h · Firebase 36h
 
 </details>
 
-<div align="center">
-
-## 💻 Languages (GitHub, since account created)
-
-<img src="./github-metrics.svg" alt="GitHub languages" width="100%">
-
-</div>
-
----
+<br>
 
 <div align="center">
+
+## 💻 Languages on GitHub
+
+<img src="./github-metrics.svg" alt="GitHub languages" width="70%">
+
+<br><br>
 
 ## 🛠️ Tech Stack
 
@@ -102,11 +103,7 @@ Jest 88h · FastAPI 66h · Axum 48h · Serde 48h · Tokio 48h · Firebase 36h
 <sub>DESIGN</sub><br>
 <img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" alt="Design">
 
-</div>
-
----
-
-<div align="center">
+<br><br>
 
 ## 🚀 Focus Areas
 
@@ -140,7 +137,7 @@ Building and shipping software at Nexty Labs.
 
 </details>
 
----
+<br>
 
 <div align="center">
 
@@ -150,7 +147,7 @@ Building and shipping software at Nexty Labs.
 
 <br>
 
-<img src="./github-overview.svg" alt="GitHub overview" width="100%">
+<img src="./github-overview.svg" alt="Contribution calendar" width="80%">
 
 <br><br>
 
