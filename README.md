@@ -46,7 +46,7 @@ hunting   ->  web & API vulnerabilities
 
 ## 💻 Languages (GitHub, since account created)
 
-<img src="./github-metrics.svg" alt="GitHub metrics" width="100%">
+<img src="./github-metrics.svg" alt="GitHub languages" width="100%">
 
 </div>
 
@@ -115,16 +115,7 @@ Building and shipping software at Nexty Labs.
 
 <br>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DhanzzZ&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff8a45&icon_color=ff8a45&text_color=c9d1d9" alt="Stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhanzzZ&layout=donut&langs_count=10&hide_border=true&bg_color=0d1117&title_color=ff8a45&text_color=c9d1d9" alt="Top languages">
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DhanzzZ&bg_color=0d1117&color=ff8a45&line=ff7a2f&point=f5f1ea&area=true&hide_border=true" alt="Contribution graph" width="100%">
-
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=DhanzzZ&theme=onedark&no-frame=true&no-bg=true&margin-w=8" alt="Trophies">
+<img src="./github-overview.svg" alt="GitHub overview" width="100%">
 
 <br><br>
 
