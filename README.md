@@ -12,8 +12,8 @@
 <p>
   <a href="https://www.linkedin.com/in/ramdhani-hadi-winarno/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=ff7a2f" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/ramdhanihw.xyz"><img src="https://img.shields.io/badge/Instagram-%40ramdhanihw.xyz-0d1117?style=for-the-badge&logo=instagram&logoColor=white&labelColor=ff7a2f" alt="Instagram"></a>
-  <img src="https://img.shields.io/github/followers/DhanzzZ?style=for-the-badge&label=followers&labelColor=ff7a2f&color=0d1117" alt="Followers">
-  <img src="https://komarev.com/ghpvc/?username=DhanzzZ&label=views&color=ff7a2f&style=for-the-badge&labelColor=0d1117" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/RamdhaniHW420?style=for-the-badge&label=followers&labelColor=ff7a2f&color=0d1117" alt="Followers">
+  <img src="https://komarev.com/ghpvc/?username=RamdhaniHW420&label=views&color=ff7a2f&style=for-the-badge&labelColor=0d1117" alt="Profile views">
 </p>
 
 </div>
@@ -39,8 +39,43 @@ hunting   ->  web & API vulnerabilities
 
 </div>
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
+```console
+Period     : 01 Mar 2022 - 05 Dec 2026
+Total Time : 5082 hrs 11 mins
+
+💻 Languages
+TypeScript   1965h 57m  ████████████████████████  165.07 %
+JavaScript   1009h  7m  ████████████░░░░░░░░░░░░   84.73 %
+Python        725h 34m  █████████░░░░░░░░░░░░░░░   60.92 %
+C++           718h 27m  █████████░░░░░░░░░░░░░░░   60.33 %
+HTML          241h 21m  ███░░░░░░░░░░░░░░░░░░░░░   20.27 %
+Vue           108h 24m  █░░░░░░░░░░░░░░░░░░░░░░░    9.10 %
+CSS           104h 20m  █░░░░░░░░░░░░░░░░░░░░░░░    8.76 %
+Go             83h 20m  █░░░░░░░░░░░░░░░░░░░░░░░    7.00 %
+
+⚡ Frameworks
+React         1359h  1m  █████████████████░░░░░░░  114.11 %
+Tailwind CSS  1190h 39m  ███████████████░░░░░░░░░   99.97 %
+Express.js    1045h 33m  █████████████░░░░░░░░░░░   87.79 %
+Next.js        549h 15m  ███████░░░░░░░░░░░░░░░░░   46.12 %
+Vite           470h  8m  ██████░░░░░░░░░░░░░░░░░░   39.48 %
+React Native   339h 36m  ████░░░░░░░░░░░░░░░░░░░░   28.52 %
+```
+
+<details>
+<summary><b>📊 Show full breakdown (more languages &amp; frameworks)</b></summary>
+
+<br>
+
+```console
+Java 59h 50m (5.02%) · Rust 29h (2.44%) · Shell 15h 6m (1.27%) · PHP 12h 17m (1.03%)
+Dockerfile 7h 47m (0.65%) · Kotlin 1h 35m (0.13%)
+
+Mongoose 328h · Flask 275h · SQLAlchemy 275h · Supabase 211h · Vue.js 198h
+Jest 88h · FastAPI 66h · Axum 48h · Serde 48h · Tokio 48h · Firebase 36h
+```
+
+</details>
 
 <div align="center">
 
@@ -111,7 +146,7 @@ Building and shipping software at Nexty Labs.
 
 ## 📈 Activity
 
-<img src="https://streak-stats.demolab.com?user=DhanzzZ&hide_border=true&background=0d1117&ring=ff8a45&fire=ff8a45&currStreakLabel=ff8a45&sideLabels=c9d1d9&currStreakNum=f5f1ea&sideNums=f5f1ea&dates=6b7480&stroke=30363d" alt="GitHub streak">
+<img src="https://streak-stats.demolab.com?user=RamdhaniHW420&hide_border=true&background=0d1117&ring=ff8a45&fire=ff8a45&currStreakLabel=ff8a45&sideLabels=c9d1d9&currStreakNum=f5f1ea&sideNums=f5f1ea&dates=6b7480&stroke=30363d" alt="GitHub streak">
 
 <br>
 
